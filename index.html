@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bách Hoá Điện Tử</title>
+    <link rel="stylesheet" href="styles.css"> <!-- Liên kết đến file CSS -->
+</head>
+<body>
+    <div id="login-page" class="login-form">
+        <h2>Đăng Nhập</h2>
+        <input type="text" id="username" placeholder="Tài khoản">
+        <input type="password" id="password" placeholder="Mật khẩu">
+        <button onclick="login()">Đăng Nhập</button>
+    </div>
+
+    <div id="shop-page" class="hidden">
+        <header>
+            <h1>Bách Hoá Điện Tử</h1>
+            <div class="cart" onclick="openCart()">
+                🛒
+                <span id="cart-count" class="cart-count">0</span>
+            </div>
+        </header>
+        <div class="container">
+            <div class="products" id="products"></div>
+        </div>
+    </div>
+
+    <div id="cart-modal" class="modal">
+        <div class="modal-content">
+            <h2>Giỏ Hàng</h2>
+            <ul id="cart-items"></ul>
+            <h3>Tổng tiền: <span id="total-price">0</span></h3>
+            <button class="checkout-btn" onclick="checkout()">Thanh Toán Ngay</button>
+            <button class="close-btn" onclick="closeCart()">Đóng</button>
+        </div>
+    </div>
+
+    <div id="popup" class="popup"></div>
+
+    <script src="decor.js"></script> <!-- Liên kết đến file JS -->
+</body>
+</html>
